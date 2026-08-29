@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+venv/
+venv_new/
+.venv/
+env/
+
+# Model weights & large data
+models/
+*.pth
+*.pt
+*.onnx
+*.h5
+*.ckpt
+data/
+Dataset_BUSI_with_GT/
+
+# Node
+node_modules/
+dist/
+build/
+.vite/
+
+# Env & secrets
+.env
+.env.local
+*.local
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Logs
+*.log
+pip_list.txt

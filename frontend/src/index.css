@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-sans: 'Space Grotesk', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  background: #050d1a;
+  color: #e2eaf8;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar        { width: 6px; }
+::-webkit-scrollbar-track  { background: #050d1a; }
+::-webkit-scrollbar-thumb  { background: #1e3a5f; border-radius: 3px; }
+
+/* Page transitions */
+.page-enter        { opacity: 0; transform: translateY(12px); }
+.page-enter-active { opacity: 1; transform: translateY(0); transition: all 0.35s ease; }
+
+/* Quantum glow */
+.q-glow { box-shadow: 0 0 20px rgba(56,189,248,0.12); }
+.q-glow-strong { box-shadow: 0 0 40px rgba(56,189,248,0.2); }
